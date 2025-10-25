@@ -1,0 +1,21 @@
+#Socket.IO
+
+**Event Handling (Server Side)
+There are some reserved events, which can be accessed using the socket object on the server side.
+
+    . Connect
+    . Message
+    . Disconnect 
+    . Reconnect
+    . Ping
+    . Join
+    . Leave
+
+
+**Event Handling (Client Side)
+There are some reserved events, which can be accessed using the socket object on the client side.
+
+    . Connect
+    . Connect_error
+    . Connect_timeout
+    . Reconnect
